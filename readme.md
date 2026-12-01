@@ -16,7 +16,7 @@ A clean, dark-mode random password generator built with vanilla HTML, CSS, and J
 
 \- \*\*One-Click Copy:\*\* Copies the generated password straight to your clipboard.
 
-
+[click to view](https://minshida-latheef.github.io/pass-generator/)
 
 \## Getting Started
 
