@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KeyForge | Password Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>KeyForge</h1>
+    
+    <div class="output-box">
+      <input type="text" id="password-output" readonly value="P@ssw0rd123!">
+      <button id="copy-btn">Copy</button>
+    </div>
+
+    <div class="control-group">
+      <div class="length-header">
+        <label for="length-slider">Length</label>
+        <span id="length-val">14</span>
+      </div>
+      <input type="range" id="length-slider" min="6" max="32" value="14">
+    </div>
+
+    <div class="options">
+      <label><input type="checkbox" id="uppercase" checked> Uppercase (A-Z)</label>
+      <label><input type="checkbox" id="lowercase" checked> Lowercase (a-z)</label>
+      <label><input type="checkbox" id="numbers" checked> Numbers (0-9)</label>
+      <label><input type="checkbox" id="symbols" checked> Symbols (!@#$)</label>
+    </div>
+
+    <button id="generate-btn" class="primary">Generate Password</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
